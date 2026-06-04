@@ -1,0 +1,8 @@
+packages:
+  - "packages/*"
+  - "examples/*"
+  - "tools/*"
+allowBuilds:
+  core-js: true
+  esbuild: true
+  protobufjs: true

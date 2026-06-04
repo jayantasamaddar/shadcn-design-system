@@ -1,0 +1,29 @@
+{
+  "$schema": "https://turborepo.dev/schema.json",
+  "globalEnv": ["NODE_ENV"],
+  "tasks": {
+    "build": {
+      "dependsOn": ["^build"],
+      "outputs": [".next/**", "!.next/cache/**", "dist"]
+    },
+    "check-types": {
+      "dependsOn": ["^check-types"]
+    },
+    "dev": {
+      "persistent": true,
+      "cache": false
+    },
+    "format:check": {
+      "persistent": true,
+      "cache": true
+    },
+    "format": {
+      "persistent": true,
+      "cache": true
+    },
+    "serve:docs": {
+      "persistent": true,
+      "cache": false
+    }
+  }
+}

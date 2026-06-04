@@ -1,0 +1,49 @@
+{
+  "name": "shadcn-design-system",
+  "version": "0.1.0",
+  "description": "Design System based on Radix UI (ShadCN) and Tailwind CSS",
+  "private": true,
+  "main": "index.js",
+  "workspaces": [
+    "packages/*",
+    "tools/*",
+    "examples/*"
+  ],
+  "scripts": {
+    "build": "turbo run build",
+    "check-types": "tsc --noEmit",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "format:check": "turbo format:check",
+    "format": "turbo format",
+    "sync": "syncpack lint",
+    "sync:fix": "syncpack fix",
+    "serve:docs": "turbo serve:docs",
+    "prepare": "husky"
+  },
+  "keywords": [],
+  "author": {
+    "name": "Jayanta Samaddar",
+    "email": "jayanta@zenius.one"
+  },
+  "license": "MIT",
+  "packageManager": "pnpm@11.5.0",
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@workspace/eslint-config": "workspace:*",
+    "@workspace/prettier-config": "workspace:*",
+    "@workspace/typescript-config": "workspace:*",
+    "@redocly/cli": "^2.20.2",
+    "husky": "^9.1.7",
+    "prettier": "^3.8.3",
+    "prettier-plugin-tailwindcss": "^0.7.3",
+    "syncpack": "^14.2.0",
+    "turbo": "^2.9.16",
+    "typescript": "^6.0.3"
+  },
+  "publishConfig": {
+    "access": "restricted"
+  }
+}
